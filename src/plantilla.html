@@ -84,12 +84,20 @@ h3{font-size:17px;margin:0 0 6px;font-weight:650}
 .pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;padding:3px 9px;border-radius:9px;background:rgba(14,143,132,.14);color:#0b6f66}
 .pill.o{background:rgba(224,112,44,.15);color:#a6480f}
 .pill.g{background:rgba(28,31,38,.08);color:var(--ink2)}
+.ejes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.ejes button{border:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;line-height:1.25;text-align:left;padding:4px 10px 4px 4px;border-radius:9px;background:rgba(14,143,132,.14);color:#0b6f66;transition:background .2s}
+.ejes button:hover{background:rgba(14,143,132,.26)}
+.ejes button b{flex:none;display:grid;place-items:center;width:19px;height:19px;border-radius:6px;background:var(--teal);color:#fff;font-size:11px}
+.big2{font-size:22px;font-weight:750;letter-spacing:-.01em;margin:2px 0 8px}
+.big2 .muted{font-size:13px;font-weight:500;letter-spacing:0}
+.ejes.prin span{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;line-height:1.25;padding:4px 10px 4px 4px;border-radius:9px;background:rgba(201,42,138,.13);color:#9c1468}
+.ejes.prin span b{flex:none;display:grid;place-items:center;width:19px;height:19px;border-radius:6px;background:#c92a8a;color:#fff;font-size:11px}
 .muted{color:var(--ink3);font-size:13.5px}
-.minis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.mini{background:rgba(255,255,255,.85);border-radius:14px;padding:12px}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mini{background:rgba(255,255,255,.85);border-radius:14px;padding:10px}
 .mini b{display:block;font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}
 .mini span{font-size:12px;color:var(--ink2);line-height:1.3;display:block}
-.mini i{font-style:normal;font-size:11.5px;font-weight:700;color:var(--teal)}
+.mini i{font-style:normal;font-size:10.5px;font-weight:700;color:var(--teal);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .quad{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .qt{border-radius:22px;padding:18px;background:rgba(255,255,255,.55);display:flex;flex-direction:column;gap:6px;min-height:150px}
 .qt.hero{background:linear-gradient(150deg,#22c3b2,#0a7f75);color:#fff}
@@ -108,6 +116,8 @@ h3{font-size:17px;margin:0 0 6px;font-weight:650}
 .tab:hover{background:rgba(255,255,255,.5)}
 .tab.on{background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.08)}
 .tab.on b{background:var(--teal);color:#fff}
+.scale{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;font-size:13.5px;line-height:1.45;color:var(--ink2);background:rgba(255,255,255,.55);border:1px solid var(--stroke);border-radius:14px;padding:9px 14px}
+.scale svg{flex:none;width:20px;height:20px;color:var(--teal);margin-top:1px}
 .square{border-radius:var(--r-lg);background:rgba(255,255,255,.72);border:1px solid var(--stroke);padding:18px;min-height:420px}
 .square iframe{width:100%;border:0;display:block;min-height:400px;background:transparent}
 .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
@@ -281,14 +291,18 @@ table.lines .nb{position:absolute;left:6px;top:8px;width:24px;height:24px;border
       <div class="card">
         <div class="cap"><h3>Estructura del documento</h3><span class="pill g">4 niveles</span></div>
         <div class="big">7 ejes</div>
-        <span class="pill">↑ 4 principios</span> <span class="muted">vida, familia, libertad y seguridad (p. 10)</span>
+        <div class="ejes" id="ejes-chips" aria-label="Los siete ejes"></div>
+        <div class="big2">4 principios <span class="muted">rectores del plan (p. 10)</span></div>
+        <div class="ejes prin" aria-label="Los cuatro principios">
+          <span><b>1</b>Vida</span><span><b>2</b>Familia</span><span><b>3</b>Libertad</span><span><b>4</b>Seguridad</span>
+        </div>
         <div class="inner" style="margin-top:16px">
           <div class="muted" style="font-weight:600;color:var(--ink)">Jerarquía programática <span class="muted">| pp. 99-496</span></div>
           <div class="minis">
-            <div class="mini"><i>Eje</i><b>7</b><span>Grandes apuestas</span></div>
-            <div class="mini"><i>Tema</i><b>30</b><span>Problema y objetivo</span></div>
-            <div class="mini"><i>Estrategia</i><b>123</b><span>Líneas de acción</span></div>
-            <div class="mini"><i>Iniciativa</i><b>~367</b><span>Programas con nombre</span></div>
+            <div class="mini"><i>Ejes</i><b>7</b><span>Grandes apuestas</span></div>
+            <div class="mini"><i>Temas</i><b>30</b><span>Problema y objetivo</span></div>
+            <div class="mini"><i>Estrategias</i><b>123</b><span>Líneas de acción</span></div>
+            <div class="mini"><i>Iniciativas</i><b>~367</b><span>Programas con nombre</span></div>
           </div>
         </div>
       </div>
@@ -309,6 +323,7 @@ table.lines .nb{position:absolute;left:6px;top:8px;width:24px;height:24px;border
     <div class="card anchor" id="v1-tableros">
       <div class="cap"><div><h2>Resúmenes visuales por eje</h2><p class="sub" style="margin:0">Haz clic en un número para cambiar de eje</p></div></div>
       <div class="tabs" role="tablist" id="rv-tabs"></div>
+      <p class="scale"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10"/><path d="M4 12h16"/><path d="M4 17h7"/></svg><span><b>Cómo leer las barras:</b> en el tablero General, cada barra es el <b>número de estrategias</b> de un tema; en los tableros por eje, las <b>páginas</b> de cada estrategia en el PDF. Miden la extensión en el documento, <b>no la importancia ni el presupuesto</b>: el PND no prioriza ni asigna montos a sus estrategias.</span></p>
       <div class="square"><div class="cap"><h3 id="rv-title"></h3><span class="muted" id="rv-meta"></span></div><iframe id="rv-frame" title="Resumen visual del eje" loading="eager"></iframe></div>
     </div>
     <div class="card org anchor" id="v1-organizacion">
@@ -641,6 +656,8 @@ function loadRV(i){
 frame.addEventListener('load',()=>{const d=frame.contentDocument;if(!d)return;const fit=()=>{frame.style.height=(d.documentElement.scrollHeight+4)+'px';};fit();new ResizeObserver(fit).observe(d.body);});
 rvTabs.addEventListener('click',ev=>{const b=ev.target.closest('.tab');if(b)loadRV(+b.dataset.i);});
 loadRV(0);
+$('#ejes-chips').innerHTML=EJES.slice(1).map((e,i)=>`<button type="button" data-i="${i+1}" title="Ver el resumen visual del eje ${e.k}"><b>${e.k}</b>${e.n}</button>`).join('');
+$('#ejes-chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;loadRV(+b.dataset.i);document.getElementById('v1-tableros').scrollIntoView({behavior:'smooth'});});
 
 /* ---------- vista 2 ---------- */
 hbars('ch-id',[
